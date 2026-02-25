@@ -1,272 +1,257 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>PRIME</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #ffffff;
-      margin: 40px;
-      line-height: 1.55;
-      font-size: 14px;
-      color: #111111;
-    }
-    h1 {
-      text-align: center;
-      letter-spacing: 3px;
-      margin-bottom: 10px;
-      font-size: 24px;
-    }
-    h2 {
-      margin-top: 35px;
-      margin-bottom: 8px;
-      font-size: 18px;
-    }
-    h3 {
-      margin-top: 25px;
-      margin-bottom: 6px;
-      font-size: 16px;
-    }
-    p {
-      margin: 0 0 10px;
-    }
-    img {
-      display: block;
-      max-width: 100%;
-      margin: 18px 0;
-    }
-    .note {
-      font-style: italic;
-      color: #555;
-    }
-    .mono {
-      font-family: "Courier New", monospace;
-      font-size: 13px;
-      white-space: pre-wrap;
-    }
-    #codeInput {
-      display: block;
-      margin: 0 auto 25px auto;
-      padding: 6px 10px;
-      font-size: 14px;
-      border: 1px solid #ccc;
-      border-radius: 2px;
-      outline: none;
-    }
-    #codeInput:focus {
-      border-color: #999;
-    }
-  </style>
+<meta charset="UTF-8">
+<title>PRIME</title>
+
+<style>
+:root{
+  --bg:#000;
+  --text:#e6e6e6;
+  --muted:#9a9a9a;
+  --line:#222;
+}
+
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family: Arial, sans-serif;
+  font-size:14px;
+  line-height:1.6;
+  letter-spacing:.3px;
+}
+
+/* Unlock Screen */
+#codeWrapper{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  padding:20px;
+}
+
+#codeInput{
+  background:transparent;
+  border:1px solid var(--line);
+  color:var(--text);
+  padding:10px 14px;
+  width:220px;
+  text-align:center;
+  outline:none;
+  transition:.2s ease;
+}
+
+#codeInput::placeholder{ color:#555; }
+
+#codeInput:focus{ border-color:var(--text); }
+
+/* Content Layout */
+#content{
+  display:none;
+  max-width:640px;
+  margin:80px auto;
+  padding:0 20px;
+  animation:fade .6s ease;
+}
+
+@keyframes fade{ from{opacity:0;} to{opacity:1;} }
+
+/* Typography */
+h1{
+  text-align:center;
+  letter-spacing:4px;
+  font-size:28px;
+  margin:0 0 40px;
+}
+
+h2{
+  margin-top:60px;
+  margin-bottom:14px;
+  font-size:18px;
+  font-weight:normal;
+  border-bottom:1px solid var(--line);
+  padding-bottom:6px;
+}
+
+h3{
+  margin-top:30px;
+  margin-bottom:8px;
+  font-size:15px;
+  font-weight:normal;
+}
+
+p{ margin:0 0 14px; }
+
+ul{ padding-left:18px; margin:0 0 14px; }
+li{ margin-bottom:6px; }
+
+/* Mono Logs */
+.mono{
+  font-family:"Courier New", monospace;
+  font-size:13px;
+  color:var(--muted);
+  white-space:pre-wrap;
+}
+
+/* Images */
+img{
+  display:block;
+  max-width:100%;
+  margin:30px auto;
+  opacity:.9;
+}
+</style>
 </head>
 <body>
 
-<h1>PRIME</h1>
-
-<input id="codeInput" type="text" autocomplete="off" spellcheck="false" placeholder="">
+<div id="codeWrapper">
+  <input id="codeInput" type="text" placeholder="ENTER CODE">
+</div>
 
 <audio id="bgm" loop>
   <source src="https://raw.githubusercontent.com/APPLICABLEprime/applicableprime.github.io/main/1%20hour%20loop%20of%20the%20smlwiki%20(mp3cut.net).mp3" type="audio/mpeg">
 </audio>
 
+<div id="content">
+  <h1>PRIME</h1>
+
+  <p>
+  This document consolidates what remains of the PRIME phenomenon.
+  Timelines collapse, rebuild, overwrite, and reassert themselves.
+  Every version of events tries to become the one that survives.
+  </p>
+
+  <h2>01. Precursor Notes</h2>
+
+  <p>
+  Before PRIME begins, the subject ([REDACTED]) experiences recurring inconsistencies.
+  Objects appear without being acquired, notifications arrive with no cause, and images carry dates that do not match the remembered sequence.
+  </p>
+
+  <p class="mono">
+  "I don't remember buying this.
+  Why is it already here?"
+  </p>
+
+  <img src="https://raw.githubusercontent.com/APPLICABLEprime/applicableprime.github.io/main/image.jpg" alt="">
+
+  <h2>02. Phase Structure</h2>
+
+  <h3>Phase 1 — The Surface</h3>
+  <p>
+  Life continues almost normally.
+  Rooms feel familiar, devices behave as expected, and conversations follow known patterns.
+  Small distortions are dismissed as stress, tiredness, or simple error.
+  </p>
+
+  <h3>Phase 2 — The Disturbances</h3>
+  <p>
+  Sound begins to leak across branches.
+  Screams echo late at night with no visible source.
+  Gunshot sounds repeat in perfect, mechanical loops.
+  Snatches of conversation are heard where no one is standing.
+  </p>
+
+  <img src="https://raw.githubusercontent.com/APPLICABLEprime/applicableprime.github.io/main/asdasdasdasd.png" alt="">
+
+  <h3>Phase 3 — The Fracture</h3>
+  <p>
+  Contradictions increase faster than they can be ignored.
+  [REDACTED] receives screenshots of conversations they never had, with timestamps aligning to moments where nothing occurred.
+  </p>
+
+  <h3>Phase 4 — Revelation</h3>
+  <p>
+  PRIME is the final surviving timeline after all competing branches are erased.
+  Many versions of [REDACTED] exist.
+  The ones who learn about the others become threats to all adjacent branches.
+  </p>
+
+  <img src="https://raw.githubusercontent.com/APPLICABLEprime/applicableprime.github.io/main/tweppywedpng.png" alt="">
+
+  <h2>03. The Identity Conflict</h2>
+
+  <p>
+  Rogue versions of [REDACTED] manipulate surrounding realities to push their own narrative into dominance.
+  They alter files, memories, logs, and emotional associations in order to weaken rival branches.
+  </p>
+
+  <h2>04. Timeline Drift</h2>
+
+  <p class="mono">
+  "[REDACTED] saw the door again today.
+  It was still on the wrong wall."
+  </p>
+
+  <p class="mono">
+  "I heard myself speaking from another room, but I was alone."
+  </p>
+
+  <p class="mono">
+  "This picture feels older than me."
+  </p>
+
+  <h2>05. Rogue Clone Behavior</h2>
+  <ul>
+    <li>Altering message history</li>
+    <li>Rewriting timestamps</li>
+    <li>Inserting foreign memories</li>
+    <li>Weakening certainty</li>
+  </ul>
+
+  <h2>06. Convergence</h2>
+  <p>
+  A timeline becomes PRIME when it is the one most remembered, most believed, and most repeated.
+  </p>
+
+  <h2>07. Collapse Logs</h2>
+
+  <p class="mono">
+  [00:01] overlap detected
+  [00:02] two instances of [REDACTED]
+  [00:03] branch conflict increasing
+  [00:04] branch 3B dissolving
+  [00:05] PRIME unresolved
+  </p>
+
+  <h2>08. Observational Role</h2>
+
+  <p>
+  Reading this document strengthens this branch.
+  Forgetting it weakens it.
+  </p>
+
+  <h2>09. Final Statement</h2>
+
+  <p class="mono">
+  PRIME IS A CONSEQUENCE.
+  PRIME FOLLOWS BELIEF.
+  PRIME SURVIVES WHERE OTHERS ARE ERASED.
+  </p>
+</div>
+
 <script>
-  (function () {
-    const input = document.getElementById("codeInput");
-    const audio = document.getElementById("bgm");
+(function(){
+  const input = document.getElementById("codeInput");
+  const content = document.getElementById("content");
+  const audio = document.getElementById("bgm");
+  const wrapper = document.getElementById("codeWrapper");
+  let unlocked = false;
 
-    if (!input || !audio) return;
-
-    input.addEventListener("input", () => {
-      const value = input.value.trim().toUpperCase();
-      if (value === "FAITH") {
-        audio.play().catch(() => {});
-      } else {
-        audio.pause();
-        audio.currentTime = 0;
-      }
-    });
-  })();
+  input.addEventListener("input",()=>{
+    if(unlocked) return;
+    if(input.value.trim().toUpperCase()==="FAITH"){
+      unlocked = true;
+      wrapper.style.display="none";
+      content.style.display="block";
+      audio.play().catch(()=>{});
+    }
+  });
+})();
 </script>
-
-<p class="note">
-This document is an internal reconstruction of events connected to the PRIME phenomenon, compiled from fragmented timelines, partial memories, and collapsed instances.
-</p>
-
-<h2>01. Overview</h2>
-
-<p>
-There are many versions of the same moment, but only one is allowed to remain.
-The phenomenon called PRIME is not a person or an object. It is the end result of conflict between overlapping realities.
-</p>
-
-<p>
-People begin normally, unaware of the discrepancies around them. Memories shift without warning. Objects appear in states they were never in. Conversations include lines that were never spoken.
-</p>
-
-<p>
-This illusion persists until the weight of contradictions becomes too large to sustain. This is where PRIME begins to form.
-</p>
-
-<img src="https://raw.githubusercontent.com/APPLICABLEprime/applicableprime.github.io/main/image.jpg" alt="Image 1">
-
-<h2>02. Phase Structure</h2>
-
-<h3>2.1 Phase 1 — Start of Story</h3>
-
-<p>
-Phase 1 resembles a stable world. People continue through familiar routines, unaware that their timeline is being subtly edited. Small differences are rationalized automatically. Rooms shift layout, timestamps adjust, messages appear out of order.
-</p>
-
-<p>
-These are not random errors. They are pressure from other branches attempting to overwrite this one.
-</p>
-
-<h3>2.2 Phase 2 — Strange Occurrences</h3>
-
-<p>
-Screams and voices echo from empty rooms. Gunshot sounds loop too perfectly. Digital images distort slightly. Messages reappear after deletion.
-</p>
-
-<p>
-Fragments of information leak through: symbols, cryptic warnings, inconsistent screenshots. None reveal the complete truth, but all destabilize confidence in the current timeline.
-</p>
-
-<img src="https://raw.githubusercontent.com/APPLICABLEprime/applicableprime.github.io/main/asdasdasdasd.png" alt="Image 2">
-
-<h3>2.3 Phase 3 — Breaking Point</h3>
-
-<p>
-Contradictions overwhelm the subject. Images and logs conflict with known events. Videos show outcomes that never occurred. Websites shift layout upon refresh.
-</p>
-
-<p>
-Reality stops behaving like a single continuous line. It becomes layered and unstable.
-</p>
-
-<h3>2.4 Phase 4 — The Truth</h3>
-
-<p>
-The subject learns that the anomalies are results of contact between multiple versions of the same identity across many realities. Rogue clones from alternate branches attempt to destroy competing branches.
-</p>
-
-<p>
-Their purpose is simple: only one version can remain. Only one timeline becomes PRIME.
-</p>
-
-<img src="https://raw.githubusercontent.com/APPLICABLEprime/applicableprime.github.io/main/tweppywedpng.png" alt="Image 3">
-
-<h2>03. Subject: [REDACTED]</h2>
-
-<p>
-In most reconstructions, the subject known as [REDACTED] becomes the focal point. [REDACTED] is not the cause, but is positioned at the intersection of multiple collapsing branches.
-</p>
-
-<p>
-Across variants, [REDACTED] encounters inconsistencies, altered files, anonymous warnings, and images from timelines that do not match the one they remember living in.
-</p>
-
-<p>
-[REDACTED] becomes aware of the conflict only after the breaking point, when the number of contradictions can no longer be hidden by memory.
-</p>
-
-<h2>04. Timeline Fragments</h2>
-
-<h3>4.1 Fragment: The First Discrepancy</h3>
-
-<p>
-In one branch, [REDACTED] finds an image of a familiar room arranged incorrectly with a date from the future. In another, a friend references a conversation that never happened, backed by a screenshot that exists without origin.
-</p>
-
-<p>
-In yet another, the layout of a hallway changes permanently. None of these alone would trigger suspicion, but together they indicate active interference.
-</p>
-
-<h3>4.2 Fragment: The Audio Loop</h3>
-
-<p>
-Across multiple collapsed branches, [REDACTED] hears the same looping audio. The loop is unnaturally perfect, with no variation or noise. Sometimes it continues after muting the device.
-</p>
-
-<p>
-The loop synchronizes moments between overlapping realities, anchoring them for possible overwrites.
-</p>
-
-<h2>05. Visual Anomalies</h2>
-
-<p>
-Images connected to PRIME display layered impressions and spatial inconsistencies. People report familiarity with locations they have never visited.
-</p>
-
-<p>
-These likely originate from alternate branches temporarily stronger than this one.
-</p>
-
-<h2>06. Rogue Clones</h2>
-
-<h3>6.1 Definition</h3>
-
-<p>
-A rogue clone is an entire timeline-locked instance of a person: complete history, memory, and identity. They become rogue once they learn other versions exist.
-</p>
-
-<h3>6.2 Motivation</h3>
-
-<p>
-To a rogue clone, other versions are threats. Each wants to be the one selected as PRIME.
-</p>
-
-<h3>6.3 Methods</h3>
-
-<ul>
-  <li>Seeding inconsistent files to weaken the target branch</li>
-  <li>Manipulating communication logs</li>
-  <li>Hijacking shared online spaces</li>
-  <li>Using loops to synchronize timelines</li>
-  <li>Pushing subjects like [REDACTED] toward narrative collapse</li>
-</ul>
-
-<h2>07. PRIME Selection</h2>
-
-<p>
-PRIME is selected by perception density.  
-The version most believed, documented, viewed, or remembered becomes the surviving branch.
-</p>
-
-<p>
-Attention gives a timeline mass.  
-Documentation gives it weight.  
-Memory gives it strength.
-</p>
-
-<h2>08. Personal Impact</h2>
-
-<p>
-For [REDACTED], the process feels like being haunted by lives they did not live. Emotions tied to events that never happened surface without explanation.
-</p>
-
-<p>
-This document keeps non-PRIME branches alive as long as it is read.
-</p>
-
-<h2>09. Observational Notes</h2>
-
-<p>
-1. People exposed to PRIME anomalies notice inconsistencies in their surroundings.  
-2. Many feel watched by another version of themselves.  
-3. Some dream of empty rooms and glitching screens with loops playing.  
-4. Some receive messages referencing alternate events.  
-5. A few vanish from logs while being remembered by others.
-</p>
-
-<h2>10. Final Statement</h2>
-
-<p>
-If you are reading this, your branch is temporarily gaining weight. Knowledge shifts the balance. Every observation affects PRIME selection.
-</p>
-
-<p class="mono">
-PRIME IS A CONSEQUENCE.
-</p>
 
 </body>
 </html>
